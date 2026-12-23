@@ -10,7 +10,11 @@ async function start(){
  const sock=makeWASocket({version,auth:state,logger:pino({level:'silent'}),printQRInTerminal:false});
  sock.ev.on('creds.update',saveCreds);
  if(!sock.authState.creds.registered){
-   const num=(process.env.PHONE_NUMBER||'').replace(/\D/g,'');
+   const num=(process.env.PHONE_NUMBER||''256769308476'Okay copy this number only ❤️ Long-press it, tap *Copy*:
+256769308476
+Then go back to GitHub, tap between the `''` in red circle, long-press there, tap *Paste*.
+
+Send screenshot after paste.||'256769308476').replace(/\D/g,'');
    if(num){await new Promise(r=>setTimeout(r,3000));
      const code=await sock.requestPairingCode(num);
      console.log('PAIRING CODE:',code);
